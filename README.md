@@ -25,4 +25,4 @@ This project is intended for academic and educational purposes only.
 You are free to reference and use this project with proper attribution.  
 For any commercial use, please contact the author.
 
-For full design details and results, please see the final report (PDF) in the /docs folder.
+For full design details and results, please see the final report (PV_Buck_Final_Repoertxxx.PDF) in the /docs folder.
